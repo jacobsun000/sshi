@@ -1,0 +1,4 @@
+[project]
+name = "sshi"
+version = "0.1.0"
+description = "Tiny SSH instance manager with JSON inventory and completions"
